@@ -1,0 +1,172 @@
+{
+  "pizza-sales": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Menganalisis performa penjualan pizza untuk mengetahui pendapatan, jumlah pesanan, produk terlaris, serta pola penjualan berdasarkan waktu, kategori, dan ukuran pizza"
+    },
+    "f1": {
+      "label": "Temuan (satu per baris)",
+      "value": "Total revenue mencapai $817,859.55 dari 21,350 pesanan, dengan Average Order Value (AOV) sebesar $38.31.\nKategori Classic menghasilkan sekitar 30% dari total pizza terjual dan menjadi kategori dengan volume penjualan tertinggi.\nPenjualan menunjukkan fluktuasi bulanan, dengan revenue tertinggi pada Juli dan terendah sekitar Oktober–November.\nRevenue berbeda berdasarkan kategori dan ukuran pizza, sehingga kombinasi produk dan size dapat menjadi pertimbangan dalam strategi penjualan."
+    },
+    "f2": {
+      "label": "Pertanyaan (satu per baris)",
+      "value": "Berapa total pendapatan dari penjualan?\nBerapa jumlah pesanan yang diterima?\nBerapa rata-rata pendapatan per pesanan?\nBerapa jumlah pizza terjual per kategori pizza?\nApa saja 10 pizza terlaris?\nBagaimana tren pendapatan dan jumlah order dari waktu ke waktu?\nBagaimana pendapatan pizza berdasarkan kategori dan ukuran pizza?"
+    },
+    "f3": {
+      "label": "Gambar · pizza",
+      "value": "pizza"
+    },
+    "f4": {
+      "label": "Gambar · orders",
+      "value": "orders"
+    }
+  },
+  "beauty-store": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Proyek ini bertujuan untuk menganalisis performa penjualan toko kecantikan untuk mengidentifikasi produk, platform, wilayah, dan periode dengan performa terbaik berdasarkan evaluasi status transaksi."
+    },
+    "f1": {
+      "label": "Temuan (satu per baris)",
+      "value": "Performa transaksi: Transaksi Completed menghasilkan Rp244 juta dari 1.495 unit, jauh lebih tinggi dibandingkan transaksi Canceled sebesar Rp16 juta dari 108 unit. Namun, produk yang di-return perlu dievaluasi lebih lanjut karena terjadi cukup banyak sebesar Rp44 juta dari 277 unit.\nPlatform: Toko Hijau menjadi platform dengan penjualan tertinggi pada filter transaksi Completed.\nTren: Beberapa puncak penjualan terjadi pada awal hingga pertengahan 2025.\nWilayah: Penjualan tersebar di berbagai kota di Indonesia, menunjukkan adanya pasar yang cukup luas."
+    },
+    "f2": {
+      "label": "Rekomendasi",
+      "value": "Mempertahankan produk dan platform dengan performa penjualan tinggi, mengoptimalkan promosi pada periode penjualan terbaik, serta mengevaluasi produk dengan tingkat retur tinggi untuk mengidentifikasi penyebab pengembalian. Perbaikan kualitas produk, informasi produk, dan proses pengemasan dapat dilakukan untuk menekan tingkat pengembalian dan menjaga kepuasan pelanggan."
+    },
+    "f3": {
+      "label": "Gambar · store",
+      "value": "store"
+    },
+    "f4": {
+      "label": "Gambar · completed",
+      "value": "completed"
+    },
+    "f5": {
+      "label": "Gambar · canceled",
+      "value": "canceled"
+    },
+    "f6": {
+      "label": "Gambar · returned",
+      "value": "returned"
+    }
+  },
+  "sales": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Proyek ini bertujuan untuk menganalisis data transaksi penjualan untuk mengevaluasi performa transaksi, produk, pendapatan berdasarkan negara, serta membandingkan transaksi berdasarkan status untuk memperoleh gambaran kinerja penjualan."
+    },
+    "f1": {
+      "label": "Temuan (satu per baris)",
+      "value": "Transaksi: Succeeded mendominasi dengan 5,5 juta unit, menunjukkan tingkat transaksi berhasil yang tinggi.\nProduk: World War 2 Gliders Asstd menjadi produk terlaris (±56 ribu unit), sehingga perlu diprioritaskan dalam stok.\nPasar: United Kingdom dan Netherlands menjadi kontributor revenue utama dan berpotensi menjadi target pasar prioritas.\nPertumbuhan: Revenue meningkat dari ±Rp4 juta (2018) menjadi ±Rp5,6 juta (2019), menunjukkan pertumbuhan yang sangat signifikan."
+    },
+    "f2": {
+      "label": "Rekomendasi",
+      "value": "Pertahankan produk dan pasar unggulan, optimalkan stok, serta kurangi pembatalan transaksi untuk menjaga pertumbuhan revenue."
+    },
+    "f3": {
+      "label": "Gambar · sales",
+      "value": "sales"
+    },
+    "f4": {
+      "label": "Gambar · transactions",
+      "value": "transactions"
+    }
+  },
+  "tunda": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Saya dan rekan kelompok melakukan penelitian pada tugas Fieldtrip dengan objek Terumbu Karang berlokasi di Pulau Tunda, Banten. Konsep penelitian yang diambil adalah bagaimana kita dapat menganalisis populasi terumbu karang di Pulau Tunda berdasarkan data parameter fisika - kimia lingkungan perairannya, seperti suhu, salinitas, pH."
+    },
+    "f1": {
+      "label": "Gambar · reef",
+      "value": "reef"
+    },
+    "f2": {
+      "label": "Gambar · map",
+      "value": "map"
+    },
+    "f3": {
+      "label": "Gambar · research",
+      "value": "research"
+    },
+    "f4": {
+      "label": "Gambar · field",
+      "value": "field"
+    }
+  },
+  "marine-sustain": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Website MarineSustain merupakan sistem informasi berbasis web yang dikembangkan untuk mendukung upaya pemantauan dan pengelolaan sumber daya kelautan Indonesia secara berkelanjutan."
+    },
+    "f1": {
+      "label": "Paragraf",
+      "value": "MarineSustain hadir sebagai respons terhadap tantangan besar yang dihadapi sektor kelautan nasional, seperti penurunan stok ikan, risiko overfishing, serta kurangnya data terintegrasi yang dapat mendukung pengambilan kebijakan berbasis bukti ilmiah."
+    },
+    "f2": {
+      "label": "Gambar · marine",
+      "value": "marine"
+    },
+    "f3": {
+      "label": "Gambar · code",
+      "value": "code"
+    }
+  },
+  "siaga": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Program Studi Sistem Informasi Kelautan memiliki agenda expo sebagai tugas Project akhir yaitu “ASIK” di tiap semester ganjil. Project tersebut adalah integrasi dari beberapa paket mata kuliah yang outputnya berupa produk website/Prototype, proposal dengan format PKM dan Poster Ilmiah."
+    },
+    "f1": {
+      "label": "Paragraf",
+      "value": "Ini adalah Website TrushSiaga, yaitu sistem website yang dirancang sebagai alat mitigasi bencana untuk menghadapi potensi megathrust yang saat ini sedang dipantau oleh Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) khususnya untuk wilayah Selat Sunda, Banten. TrushSiaga berfokus pada data cuaca, informasi grafik dasar laut, identifikasi topografi, pemetaan wilayah terdampak, serta titik evakuasi sehingga dapat memberikan informasi bagi pengguna dalam mitigasi bencana megathrust."
+    },
+    "f2": {
+      "label": "Gambar · siaga",
+      "value": "siaga"
+    },
+    "f3": {
+      "label": "Gambar · award",
+      "value": "award"
+    },
+    "f4": {
+      "label": "Prestasi",
+      "value": "Kelompok kami lolos finalis 10 besar dari 1 angkatan dan sebagai pemenang ke 7 besar"
+    }
+  },
+  "sistem": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Dalam beberapa tugas mata kuliah, seperti basis data, rekayasa perangkat lunak, dan sebagainya. Adalah membuat struktur atau konsep sebelum perancangan sebuah sistem website seperti diagram alur, use case diagram, activity diagram, hingga CDM dan PDM untuk menggambarkan kebutuhan komponen, tahapan kerja sistem seperti input data, lalu proses data hingga menghasilkan output untuk user."
+    },
+    "f1": {
+      "label": "Paragraf",
+      "value": "Berdasarkan Dokumen teknis ini dapat memudahkan dalam tahap perancangan suatu sistem / aplikasi web serta dapat menjadi dasar / landasan pengujian sistem, seperti membuat case testing dan validasi kesesuaian dan keberhasilan sistem/aplikasi web tersebut."
+    },
+    "f2": {
+      "label": "Gambar · diagrams",
+      "value": "diagrams"
+    }
+  },
+  "travel": {
+    "f0": {
+      "label": "Gambar · travel",
+      "value": "travel"
+    },
+    "f1": {
+      "label": "Gambar · sustain",
+      "value": "sustain"
+    }
+  },
+  "jejak": {
+    "f0": {
+      "label": "Paragraf",
+      "value": "Tema Isu Deforestasi & Perkebunan Sawit di Indonesia\n“JEJAK AKAR”"
+    },
+    "f1": {
+      "label": "Gambar · jejak",
+      "value": "jejak"
+    }
+  }
+}

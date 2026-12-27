@@ -1,0 +1,659 @@
+{
+  "activities": [
+    {
+      "id": "desa",
+      "image": "desa",
+      "text": "Pada 07–13 Desember 2024, saya menjadi salah satu panitia divisi acara pengabdian masyarakat HIMATASKA “Desa Binaan 2024”, dengan program utama pengembangan website zona potensial penangkapan ikan dan penanaman 700 bibit mangrove di Desa Pulo Panjang, Banten.",
+      "title": "Desa Binaan 2024"
+    },
+    {
+      "id": "seminar",
+      "image": "seminar",
+      "text": "Pada tanggal 28 Oktober 2024, HIMATASKA melalui Departemen Sosial Politik mengadakan “Seminar Pergerakan 2024” sekaligus dalam rangka memperingati Hari Sumpah Pemuda. Saya diberi kesempatan untuk berpartisipasi sebagai Sekretaris Pelaksana dari acara tersebut.",
+      "title": "Seminar Pergerakan 2024"
+    },
+    {
+      "id": "ospek",
+      "image": "ospek",
+      "text": "Pada tanggal 25–28 Agustus 2025 saya berpartisipasi sebagai salah satu panitia Mentor dalam acara Ospek MOKAKU-UPI Serang 2025 sebagai acara penyambutan mahasiswa baru UPI Serang.",
+      "title": "Ospek MOKAKU-UPI Serang 2025"
+    },
+    {
+      "id": "campaign",
+      "image": "campaign",
+      "text": "Pada tanggal 21–23 Februari 2025, saya menjadi salah satu volunteer untuk acara Campaign dengan tema “Ikut Gerak, Bawa Dampak”, tujuannya untuk mendukung produk UMKM yang didirikan oleh perempuan-perempuan dari wilayah timur Indonesia.",
+      "title": "Ikut Gerak, Bawa Dampak"
+    }
+  ],
+  "categories": [
+    {
+      "id": "Analisis Data",
+      "title": "Analisis Data"
+    },
+    {
+      "id": "Sistem Informasi",
+      "title": "Sistem Informasi"
+    },
+    {
+      "id": "Riset & GIS",
+      "title": "Riset & GIS"
+    },
+    {
+      "id": "UI/UX",
+      "title": "UI/UX"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "ad625c4c-ee87-415c-a5b3-285d231a06ca",
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/naysila-novia-anggraini-754321277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+    },
+    {
+      "id": "mail",
+      "title": "naysilanoviaa@gmail.com",
+      "url": "mailto:naysilanoviaa@gmail.com"
+    },
+    {
+      "id": "ig",
+      "title": "Instagram",
+      "url": "https://www.instagram.com/naysilala_18?igsh=OW81angzZ3NueWZr"
+    }
+  ],
+  "education": [
+    {
+      "school": "Universitas Pendidikan Indonesia",
+      "period": "Juni 2023 – Desember 2026",
+      "program": "Sistem Informasi Kelautan",
+      "result": "IPK 3,86"
+    },
+    {
+      "school": "SMAN 1 Nagreg",
+      "period": "Lulus 2023",
+      "program": "MIPA (Matematika dan Ilmu Pengetahuan Alam)",
+      "result": "Nilai akhir 87,60"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "salman",
+      "title": "Wakaf Salman ITB",
+      "role": "Operational Web Developer",
+      "period": "September–November 2026 · 3 bulan",
+      "text": "Sebagai Operational Web Developer, saya bersama tim mengembangkan Lentera, platform pembelajaran internal Wakaf Salman ITB.",
+      "images": [
+        "/media/lentera3.jpg",
+        "/media/lentera4.jpeg",
+        "/media/sertif wakaf salman.jpeg"
+      ],
+      "url": "https://lentera.wakafsalman.or.id",
+      "captions": [
+        "Presentasi Project Lentera kepada Direktur Wakaf Salman ITB",
+        "Dokumentasi Tim magang dan Mentor Wakaf Salman ITB",
+        "Sertifikat magang Wakaf Salman ITB"
+      ]
+    },
+    {
+      "id": "brin",
+      "images": [
+        "/media/brin1.jpeg",
+        "/media/brin2.jpeg",
+        "/media/brin3.jpeg",
+        "/media/brin4.jpeg",
+        "/media/brin5.png"
+      ],
+      "role": "Magang riset",
+      "text": "Di Pusat Riset Iklim dan Atmosfer BRIN, saya menganalisis karakteristik upwelling di selatan Jawa untuk mengidentifikasi periode penangkapan ikan yang produktif dan aman. Saya mempresentasikan hasil riset dan menyusun satu manuskrip artikel ilmiah untuk di submit di jurnal sinta 3. Hasil dari riset ini juga dijadikan sebagai tugas akhir skripsi saya.",
+      "title": "Badan Riset dan Inovasi Nasional",
+      "url": "",
+      "period": "Februari–Juli 2026 · 6 bulan"
+    },
+    {
+      "id": "delos",
+      "images": [
+        "/media/delos1.png",
+        "/media/delos2.png",
+        "/media/delos3.png",
+        "/media/delos4.jpg"
+      ],
+      "role": "Proyek konsultansi · Tim",
+      "text": "Bersama tim, saya merancang antarmuka situs Delos Aqua di Figma dan menerapkan desainnya menggunakan Squarespace.",
+      "title": "PT Delos Teknologi Maritim Jaya",
+      "url": "",
+      "period": "Desember 2025"
+    }
+  ],
+  "profile": {
+    "about": "Saya Naysila Novia Anggraini, lulusan Sistem Informasi Kelautan dari Universitas Pendidikan Indonesia dengan fokus pada Information Systems, Data Analytics, dan Frontend Development.\n\nSaya berpengalaman mengerjakan proyek di sektor kelautan dan perikanan, bisnis dan retail, serta pendidikan dan sosial. Dalam setiap proyek, saya terbiasa mengidentifikasi kebutuhan, mengolah dan menganalisis data, hingga merancang sistem dan mengembangkan aplikasi web.\n\nMelalui pengalaman riset, magang, dan kolaborasi industri, saya berfokus pada pengembangan solusi digital yang fungsional, mudah digunakan, dan mendukung pengambilan keputusan berbasis data.",
+    "brand": "Naysila",
+    "contactText": "Saya terbuka untuk peluang kerja di bidang sistem informasi dan analisis data.",
+    "contactTitle": "Mari terhubung.",
+    "cv": "/CV porto_Naysila Novia A.pdf",
+    "headline": "Membangun Sistem, Menggali Insight.",
+    "name": "Naysila Novia",
+    "photo": "profile",
+    "role": "Information Systems & Data Analyst",
+    "summary": "Lulusan Sistem Informasi Kelautan yang tertarik pada pengembangan sistem informasi, analisis data, dan visualisasi",
+    "surname": "Anggraini"
+  },
+  "projects": [
+    {
+      "category": "Analisis Data",
+      "featured": false,
+      "id": "beauty-store",
+      "image": "/media/beautystoresales2.png",
+      "images": [
+        {
+          "image": "/media/beautystoresales2.png",
+          "title": "Transaksi selesai"
+        },
+        {
+          "image": "/media/beautystoresales1.png",
+          "title": "Transaksi dibatalkan"
+        },
+        {
+          "image": "/media/beautystoresales3.png",
+          "title": "Pengembalian produk"
+        },
+        {
+          "image": "/media/beautystoresales4.png",
+          "title": "Data transaksi"
+        }
+      ],
+      "summary": "Membandingkan penjualan, pembatalan, dan retur untuk menemukan produk dan kanal yang perlu dievaluasi.",
+      "text": "",
+      "title": "Beauty Store Sales",
+      "tools": "Power BI · Analisis penjualan",
+      "url": "",
+      "sections": [
+        {
+          "title": "Tujuan analisis",
+          "text": "Proyek ini bertujuan untuk menganalisis performa penjualan toko kecantikan untuk mengidentifikasi produk, platform, wilayah, dan periode dengan performa terbaik berdasarkan evaluasi status transaksi."
+        },
+        {
+          "title": "Temuan utama",
+          "text": [
+            "Performa transaksi: Transaksi Completed menghasilkan Rp244 juta dari 1.495 unit, jauh lebih tinggi dibandingkan transaksi Canceled sebesar Rp16 juta dari 108 unit. Namun, produk yang di-return perlu dievaluasi lebih lanjut karena terjadi cukup banyak sebesar Rp44 juta dari 277 unit.",
+            "Platform: Toko Hijau menjadi platform dengan penjualan tertinggi pada filter transaksi Completed.",
+            "Tren: Beberapa puncak penjualan terjadi pada awal hingga pertengahan 2025.",
+            "Wilayah: Penjualan tersebar di berbagai kota di Indonesia, menunjukkan adanya pasar yang cukup luas."
+          ]
+        },
+        {
+          "title": "Rekomendasi",
+          "text": "Mempertahankan produk dan platform dengan performa penjualan tinggi, mengoptimalkan promosi pada periode penjualan terbaik, serta mengevaluasi produk dengan tingkat retur tinggi untuk mengidentifikasi penyebab pengembalian. Perbaikan kualitas produk, informasi produk, dan proses pengemasan dapat dilakukan untuk menekan tingkat pengembalian dan menjaga kepuasan pelanggan."
+        }
+      ]
+    },
+    {
+      "category": "Sistem Informasi",
+      "featured": false,
+      "id": "marine-sustain",
+      "image": "marine",
+      "images": [
+        {
+          "image": "marine",
+          "title": "Situs MarineSustain"
+        },
+        {
+          "image": "/media/marinesustain.png",
+          "title": "Desain halaman utama"
+        },
+        {
+          "image": "code",
+          "title": "Implementasi situs"
+        }
+      ],
+      "summary": "Menggabungkan data stok ikan dan risiko penangkapan berlebih dalam satu sistem informasi kelautan.",
+      "text": "",
+      "title": "MarineSustain",
+      "tools": "Website · Dashboard · GIS",
+      "url": "https://www.figma.com/proto/1SUKLhLAZsiq3zLpRqKB5W/Marine-Website?node-id=2-1707&p=f&t=JMiBXcGzAhSXL2A8-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+      "sections": [
+        {
+          "title": "Tentang proyek",
+          "text": "Website MarineSustain merupakan sistem informasi berbasis web yang dikembangkan untuk mendukung upaya pemantauan dan pengelolaan sumber daya kelautan Indonesia secara berkelanjutan.\n\nMarineSustain hadir sebagai respons terhadap tantangan besar yang dihadapi sektor kelautan nasional, seperti penurunan stok ikan, risiko overfishing, serta kurangnya data terintegrasi yang dapat mendukung pengambilan kebijakan berbasis bukti ilmiah."
+        }
+      ]
+    },
+    {
+      "id": "sales-sql",
+      "title": "Sales Transaction Data Analysis & Dashboard",
+      "category": "Analisis Data",
+      "summary": "Mengolah data transaksi dari Excel dengan MySQL dan menampilkan hasilnya di dashboard interaktif React.js melalui API Flask.",
+      "tools": "MySQL · SQL · Python · Flask · React.js · Excel",
+      "image": "/media/salestransSQL1.png",
+      "images": [
+        {
+          "image": "/media/salestransSQL1.png",
+          "title": "Dashboard penjualan"
+        },
+        {
+          "image": "/media/salestransSQL2.png",
+          "title": "Pemeriksaan ID pesanan dengan SQL"
+        },
+        {
+          "image": "/media/salestransSQL3.png",
+          "title": "REST API dengan Flask"
+        },
+        {
+          "image": "/media/salestransSQL4.png",
+          "title": "Antarmuka React.js"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Kegiatan yang dilakukan",
+          "text": [
+            "Mengimpor data transaksi simulasi dari Excel ke MySQL.",
+            "Memeriksa ID pesanan dan menghitung agregat penjualan dengan SQL.",
+            "Membangun REST API menggunakan Python dan Flask.",
+            "Menghubungkan dashboard React.js ke API untuk menampilkan KPI, tren bulanan, dan lima produk terlaris."
+          ]
+        },
+        {
+          "title": "Hasil proyek",
+          "text": "Dashboard merangkum jumlah transaksi dan total pendapatan. Grafik bulanan memperlihatkan perubahan penjualan, sementara peringkat lima produk terlaris memudahkan perbandingan performa produk."
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "lentera",
+      "title": "Lentera · Wakaf Salman",
+      "category": "Sistem Informasi",
+      "featured": true,
+      "summary": "Saya bersama tim mengembangkan platform pembelajaran internal Wakaf Salman ITB sebagai bagian dari program magang.",
+      "tools": "Wakaf Salman ITB · Operational Web Developer",
+      "url": "https://lentera.wakafsalman.or.id",
+      "image": "/media/lentera1.png",
+      "images": [
+        {
+          "image": "/media/lentera1.png",
+          "title": "Beranda Lentera"
+        },
+        {
+          "image": "/media/lentera2.png",
+          "title": "Rancangan halaman dan alur pembelajaran"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Tentang Lentera",
+          "text": "Lentera membantu tim Wakaf Salman menemukan kursus dan mengakses materi pembelajaran. Dari beranda, pengguna bisa menjelajahi daftar kursus, masuk ke akun, atau membuka halaman bantuan."
+        }
+      ]
+    },
+    {
+      "category": "Analisis Data",
+      "featured": true,
+      "id": "pizza-sales",
+      "image": "/media/pizzasales1.png",
+      "images": [
+        {
+          "image": "/media/pizzasales1.png",
+          "title": "Dashboard penjualan pizza"
+        },
+        {
+          "image": "/media/pizzasales2.png",
+          "title": "Data pesanan"
+        }
+      ],
+      "summary": "Menelusuri 21.350 pesanan untuk melihat tren pendapatan, kategori favorit, dan nilai rata-rata pesanan.",
+      "text": "",
+      "title": "Pizza Sales Performance",
+      "tools": "Microsoft Excel · Dashboard",
+      "url": "",
+      "sections": [
+        {
+          "title": "Tujuan analisis",
+          "text": "Menganalisis performa penjualan pizza untuk mengetahui pendapatan, jumlah pesanan, produk terlaris, serta pola penjualan berdasarkan waktu, kategori, dan ukuran pizza"
+        },
+        {
+          "title": "Pertanyaan analisis",
+          "text": [
+            "Berapa total pendapatan dari penjualan?",
+            "Berapa jumlah pesanan yang diterima?",
+            "Berapa rata-rata pendapatan per pesanan?",
+            "Berapa jumlah pizza terjual per kategori pizza?",
+            "Apa saja 10 pizza terlaris?",
+            "Bagaimana tren pendapatan dan jumlah order dari waktu ke waktu?",
+            "Bagaimana pendapatan pizza berdasarkan kategori dan ukuran pizza?"
+          ]
+        },
+        {
+          "title": "Temuan utama",
+          "text": [
+            "Total revenue mencapai $817,859.55 dari 21,350 pesanan, dengan Average Order Value (AOV) sebesar $38.31.",
+            "Kategori Classic menghasilkan sekitar 30% dari total pizza terjual dan menjadi kategori dengan volume penjualan tertinggi.",
+            "Penjualan menunjukkan fluktuasi bulanan, dengan revenue tertinggi pada Juli dan terendah sekitar Oktober–November.",
+            "Revenue berbeda berdasarkan kategori dan ukuran pizza, sehingga kombinasi produk dan size dapat menjadi pertimbangan dalam strategi penjualan."
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Analisis Data",
+      "featured": false,
+      "id": "sales",
+      "image": "/media/salestransaction1.png",
+      "images": [
+        {
+          "image": "/media/salestransaction1.png",
+          "title": "Dashboard Power BI"
+        },
+        {
+          "image": "/media/salestransaction2.png",
+          "title": "Data transaksi"
+        }
+      ],
+      "summary": "Membandingkan tren transaksi antarnegara dan kontribusi produk terhadap pendapatan.",
+      "text": "",
+      "title": "Sales Transaction",
+      "tools": "Power BI · Visualisasi data",
+      "url": "",
+      "sections": [
+        {
+          "title": "Tujuan analisis",
+          "text": "Proyek ini bertujuan untuk menganalisis data transaksi penjualan untuk mengevaluasi performa transaksi, produk, pendapatan berdasarkan negara, serta membandingkan transaksi berdasarkan status untuk memperoleh gambaran kinerja penjualan."
+        },
+        {
+          "title": "Temuan utama",
+          "text": [
+            "Transaksi: Succeeded mendominasi dengan 5,5 juta unit, menunjukkan tingkat transaksi berhasil yang tinggi.",
+            "Produk: World War 2 Gliders Asstd menjadi produk terlaris (±56 ribu unit), sehingga perlu diprioritaskan dalam stok.",
+            "Pasar: United Kingdom dan Netherlands menjadi kontributor revenue utama dan berpotensi menjadi target pasar prioritas.",
+            "Pertumbuhan: Revenue meningkat dari ±Rp4 juta (2018) menjadi ±Rp5,6 juta (2019), menunjukkan pertumbuhan yang sangat signifikan."
+          ]
+        },
+        {
+          "title": "Rekomendasi",
+          "text": "Pertahankan produk dan pasar unggulan, optimalkan stok, serta kurangi pembatalan transaksi untuk menjaga pertumbuhan revenue."
+        }
+      ]
+    },
+    {
+      "category": "Riset & GIS",
+      "featured": false,
+      "id": "tunda",
+      "image": "map",
+      "images": [
+        {
+          "image": "map",
+          "title": "Peta stasiun penelitian"
+        },
+        {
+          "image": "reef",
+          "title": "Tabel hasil penelitian"
+        },
+        {
+          "image": "research",
+          "title": "Komposisi terumbu karang"
+        },
+        {
+          "image": "field",
+          "title": "Pengambilan data di lapangan"
+        }
+      ],
+      "summary": "Meneliti kondisi terumbu karang berdasarkan suhu, salinitas, dan pH perairan di Banten.",
+      "text": "",
+      "title": "Terumbu Karang Pulau Tunda",
+      "tools": "Pemetaan · Riset lapangan",
+      "url": "",
+      "sections": [
+        {
+          "title": "Riset lapangan",
+          "text": "Bersama tim, saya mengumpulkan data di Pulau Tunda, Banten. Kami membandingkan komposisi terumbu karang di stasiun penelitian dengan suhu, salinitas, dan pH air di lokasi tersebut."
+        }
+      ]
+    },
+    {
+      "category": "Sistem Informasi",
+      "featured": false,
+      "id": "siaga",
+      "image": "siaga",
+      "images": [
+        {
+          "image": "siaga",
+          "title": "Situs TrushSiaga"
+        },
+        {
+          "image": "award",
+          "title": "Penghargaan ASIK"
+        }
+      ],
+      "summary": "Menyajikan kondisi laut, wilayah terdampak, dan lokasi evakuasi untuk mitigasi bencana di Selat Sunda.",
+      "text": "",
+      "title": "TrushSiaga",
+      "tools": "Website · Pemetaan",
+      "url": "",
+      "sections": [
+        {
+          "title": "Tentang proyek",
+          "text": "Tim kami mengembangkan TrushSiaga untuk pameran ASIK di Program Studi Sistem Informasi Kelautan. Situs ini menggabungkan informasi cuaca, topografi, dan dasar laut dengan peta wilayah terdampak dan titik evakuasi di Selat Sunda."
+        },
+        {
+          "title": "Pencapaian",
+          "text": "Tim kami masuk sepuluh besar finalis dan meraih peringkat ketujuh."
+        }
+      ]
+    },
+    {
+      "category": "Sistem Informasi",
+      "featured": false,
+      "id": "sistem",
+      "image": "/media/dt1.png",
+      "images": [
+        {
+          "image": "/media/dt1.png",
+          "title": "Model data"
+        },
+        {
+          "image": "/media/dt2.png",
+          "title": "Relasi antartabel"
+        },
+        {
+          "image": "/media/dt3.png",
+          "title": "Struktur basis data"
+        },
+        {
+          "image": "/media/dt5.png",
+          "title": "Diagram aktivitas"
+        },
+        {
+          "image": "/media/dt6.png",
+          "title": "Diagram use case"
+        }
+      ],
+      "summary": "Menerjemahkan kebutuhan pengguna menjadi diagram alur, model data, dan dasar pengujian aplikasi.",
+      "text": "",
+      "title": "Perancangan Sistem",
+      "tools": "UML · CDM · PDM",
+      "url": "",
+      "sections": [
+        {
+          "title": "Dokumen teknis",
+          "text": "Saya memetakan alur kerja dan kebutuhan pengguna melalui diagram aktivitas dan use case. Model data konseptual dan fisik (CDM dan PDM) menjelaskan hubungan antartabel dan menjadi acuan untuk menyusun skenario pengujian."
+        }
+      ]
+    },
+    {
+      "category": "UI/UX",
+      "featured": false,
+      "id": "jejak",
+      "image": "/media/jejak akar1.png",
+      "images": [
+        {
+          "image": "/media/jejak akar1.png",
+          "title": "Halaman utama Jejak Akar"
+        },
+        {
+          "image": "/media/jejak akar2.png",
+          "title": "Rancangan halaman kampanye"
+        }
+      ],
+      "summary": "Merancang halaman kampanye tentang deforestasi dan perkebunan sawit di Indonesia.",
+      "text": "",
+      "title": "Jejak Akar",
+      "tools": "Figma · Landing page",
+      "url": "https://www.figma.com/proto/Pdkhejk2D8fvhGVp7FQxHE/Assignment-Pameo_Naysila-Novia-A--Copy-?node-id=6-141&t=Hhex27JJ4eUdQ1mX-1&starting-point-node-id=6%3A141",
+      "sections": [
+        {
+          "title": "Desain halaman kampanye",
+          "text": "Jejak Akar mengangkat isu deforestasi dan perkebunan sawit di Indonesia melalui halaman kampanye digital."
+        }
+      ]
+    },
+    {
+      "id": "marine-sustain-ui",
+      "title": "MarineSustain · UI/UX",
+      "category": "UI/UX",
+      "featured": false,
+      "summary": "Merancang navigasi dari beranda ke peta dan dashboard data kelautan.",
+      "tools": "Figma · Prototipe web",
+      "url": "https://www.figma.com/proto/1SUKLhLAZsiq3zLpRqKB5W/Marine-Website?node-id=2-1707&p=f&t=JMiBXcGzAhSXL2A8-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+      "image": "/media/marinesustain.png",
+      "images": [
+        {
+          "image": "/media/marinesustain.png",
+          "title": "Beranda MarineSustain"
+        },
+        {
+          "image": "sustain",
+          "title": "Dashboard dan halaman informasi kelautan"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Rancangan antarmuka",
+          "text": "Beranda memperkenalkan isu kelautan dan mengarahkan pengunjung ke dashboard. Peta dan grafik membantu pembaca membandingkan kondisi antarwilayah, sementara halaman Marine Life menyajikan informasi tentang biota laut."
+        }
+      ]
+    },
+    {
+      "id": "delos-aqua",
+      "title": "Delos Aqua",
+      "category": "UI/UX",
+      "featured": false,
+      "summary": "Merancang situs profil Delos Aqua untuk memperkenalkan perusahaan dan produk udangnya.",
+      "tools": "Figma · Prototipe web",
+      "url": "https://www.figma.com/proto/ur4rQUViPG6fOBFzR2O6QE/UI-UX-DELOS-Aqua?node-id=4314-2&p=f&t=GcwpdsSoiA0DlhDK-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4314%3A2",
+      "image": "/media/delos1.png",
+      "images": [
+        {
+          "image": "/media/delos1.png",
+          "title": "Beranda Delos Aqua"
+        },
+        {
+          "image": "/media/delos2.png",
+          "title": "Susunan halaman di Figma"
+        },
+        {
+          "image": "/media/delos3.png",
+          "title": "Halaman produk Our Prawns"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Rancangan antarmuka",
+          "text": "Bersama tim, saya menyusun tampilan beranda dan halaman produk di Figma. Kami menggunakan foto produk, judul singkat, dan navigasi yang konsisten, lalu menerapkan desain tersebut di Squarespace."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "frontend",
+      "title": "IT dan Pengembang Web",
+      "text": "Frontend · React.js · JavaScript · HTML · CSS · Figma · Squarespace"
+    },
+    {
+      "id": "Analisis & visualisasi data",
+      "text": "SQL · Python · Microsoft Excel · Power BI",
+      "title": "Analisis & visualisasi data"
+    },
+    {
+      "id": "Sistem informasi",
+      "text": "Pemodelan basis data · UML · Analisis kebutuhan",
+      "title": "Sistem informasi"
+    },
+    {
+      "id": "Analisis spasial",
+      "text": "ArcGIS Pro · Pemetaan data kelautan",
+      "title": "Analisis spasial"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Keahlian & kompetensi",
+      "items": [
+        {
+          "image": "/media/sertif IBM Web Fundamentals.png",
+          "title": "IBM · Web Development Fundamentals"
+        },
+        {
+          "image": "/media/sertif java script.jpg",
+          "title": "JavaScript"
+        },
+        {
+          "image": "/media/sertif phyton.png",
+          "title": "Python Fundamental"
+        },
+        {
+          "image": "/media/sertif kaggle.png",
+          "title": "Kaggle · Intro to Machine Learning"
+        },
+        {
+          "image": "/media/sertif mongoDB.png",
+          "title": "MongoDB Atlas"
+        },
+        {
+          "image": "/media/sertif rapidminer.png",
+          "title": "RapidMiner · Machine Learning Professional Certification"
+        },
+        {
+          "image": "/media/sertif class copywriting.png",
+          "title": "Copywriting"
+        }
+      ]
+    },
+    {
+      "title": "Magang",
+      "items": [
+        {
+          "image": "/media/sertif wakaf salman.jpeg",
+          "title": "Wakaf Salman ITB"
+        },
+        {
+          "image": "/media/sertif MBKM BRIN.png",
+          "title": "MBKM · BRIN"
+        }
+      ]
+    },
+    {
+      "title": "Lainnya",
+      "items": [
+        {
+          "image": "/media/sertif asik 2.jpeg",
+          "title": "Penghargaan ASIK"
+        },
+        {
+          "image": "/media/sertif presenter incoma.jpg",
+          "title": "Presenter INCOMA"
+        },
+        {
+          "image": "/media/sertif desbin.png",
+          "title": "Desa Binaan"
+        },
+        {
+          "image": "/media/sertif himataska.jpeg",
+          "title": "HIMATASKA"
+        },
+        {
+          "image": "/media/sertif Volunteer EWS.png",
+          "title": "Volunteer EWS"
+        }
+      ]
+    }
+  ]
+}

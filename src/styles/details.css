@@ -1,0 +1,43 @@
+﻿.detail {padding:60px 0 80px;max-width:1050px}
+.detail h1 {font-size:clamp(36px,5vw,72px);margin:14px 0 20px}
+.detail>p {max-width:68ch;font-size:18px}
+.detail article {border-block:1px solid var(--line);margin:32px 0;padding:28px 0 36px}
+.story {max-width:76ch}
+.story .tools {padding:0;color:var(--blue);font-weight:600;font-size:15px}
+.story section {margin-top:26px}
+.story h3 {margin-bottom:10px}
+.story ul {margin:0;padding-left:22px;color:var(--text)}
+.story li+li {margin-top:8px}
+.gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
+.gallery figure {min-width:0}
+.thumbnail {display:block;cursor:zoom-in;width:100%;aspect-ratio:16/10;background:#f3f6fc;border:1px solid var(--line);border-radius:14px;padding:10px}
+.thumbnail:hover {box-shadow:0 5px 18px #10234a1c}
+.thumbnail img {width:100%;height:100%;object-fit:contain}
+.gallery figcaption {font-size:14px;color:var(--text);margin-top:8px}
+.gallery dialog {padding:42px 12px 12px;border:none;border-radius:16px;max-width:96vw;max-height:94dvh}
+.gallery dialog::backdrop {background:#102447cc}
+.gallery dialog button {position:absolute;top:0;right:4px;font-size:26px;width:42px;height:42px}
+.gallery dialog img {width:auto;max-height:80dvh;object-fit:contain}
+body:has(dialog[open]) {overflow:hidden}
+.job>* {min-width:0}
+.job .period {margin-top:8px;font-size:14px}
+#certificates details:last-child {border-bottom:1px solid var(--line)}
+#certificates h2 {margin-bottom:26px}
+#certificates details {border-top:1px solid var(--line);padding:20px 0}
+#certificates summary {font-size:18px;color:var(--navy);margin:0}
+#certificates summary span {color:var(--blue);font-size:14px}
+#certificates .gallery {grid-template-columns:repeat(3,minmax(0,1fr))}
+#certificates .thumbnail {aspect-ratio:4/3}
+@media(max-width:850px){
+  #certificates .gallery {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .gallery,#certificates .gallery {grid-template-columns:minmax(0,1fr)}
+  .detail {padding:36px 0 50px}
+  .detail>p {font-size:16px}
+}
+@media print {#certificates {display:none}}
+
+.button.previewLink {margin-top:20px;min-height:44px;padding-inline:20px}
+.button.previewLink:hover {background:var(--navy)}
+.button.previewLink span {font-size:18px}
